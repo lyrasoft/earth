@@ -8,8 +8,8 @@ This document supplements the LYRASOFT package development workflow. First compl
 
 - `.gitignore`: Use this shared version as a reference: <https://raw.githubusercontent.com/lyrasoft/luna/refs/heads/master/.gitignore>, and adjust it as needed.
 - `.gitattributes`: Use the template at `../../assets/.gitattributes` and adjust it as needed for the package.
-- `README.md`: You can start with the package title.
 - `VERSION`: Start with `0.1.0`.
+- `README.md`: Add the package title only.
 
 ## PHP-CS-Fixer and Git Hook
 
@@ -105,3 +105,7 @@ Other considerations:
 
 - Use SQLite for database tests by default.
 - If database tests are needed, preferably generate a different Database / Schema using a different hash each time a test starts, to prevent interference when multiple processes run tests simultaneously.
+
+## Complete README
+
+Only refer to this when the user explicitly asks for a README: copy the template `../../assets/packages/README.md` to the package root, fill it in by following the [package README writing guide](lyrasoft-package-readme.md), and remove all `agent` comments. Usually handle this after the feature is complete.
