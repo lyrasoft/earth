@@ -29,17 +29,16 @@ class FrontMiddleware extends AbstractLifecycleMiddleware
         protected HtmlFrame $htmlFrame,
         protected UnicornScript $unicornScript,
         protected FontAwesomeScript $fontAwesomeScript,
-    ) {
-    }
+    ) {}
 
     /**
      * prepareExecute
      *
      * @param  ServerRequestInterface  $request
      *
-     * @return void
-     * @throws InvalidArgumentException
-     * @throws DefinitionException
+     * @return  void
+     * @throws  InvalidArgumentException
+     * @throws  DefinitionException
      */
     protected function preprocess(ServerRequestInterface $request): void
     {
@@ -70,7 +69,5 @@ class FrontMiddleware extends AbstractLifecycleMiddleware
         }
     }
 
-    protected function postProcess(ResponseInterface $response): void
-    {
-    }
+    protected function postProcess(ResponseInterface $response): void {}
 }
