@@ -24,7 +24,7 @@ export default defineConfig(({ mode }) => {
       },
     },
     plugins: [
-      useFusion(() => import('./fusionfile')),
+      useFusion(() => import('./fusionfile.mts')),
     ],
   };
 });
