@@ -32,9 +32,17 @@
         "lyrasoft/toolkit": "^1.0"
     },
     "require-dev": {
+        "phpunit/phpunit": "^13.4",
         "friendsofphp/php-cs-fixer": "^3.95"
     },
     "scripts": {
+        "test": [
+            "@php vendor\\bin\\phpunit"
+        ],
+        "test:coverage": [
+            "@putenv XDEBUG_MODE=coverage",
+            "@php vendor\\bin\\phpunit --coverage-html tmp\\coverage"
+        ],
         "post-create-project-cmd": [
             "@php windwalker pkg:install windwalker/unicorn lyrasoft/luna --tag routes --details 2",
             "Windwalker\\Core\\Composer\\StarterInstaller::rootInstall",
@@ -63,6 +71,14 @@
         },
         "files": [
             "src/bootstrap.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "App\\Tests\\": "tests/"
+        },
+        "files": [
+            "tests/bootstrap.test.php"
         ]
     },
     "config": {
