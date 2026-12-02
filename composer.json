@@ -43,6 +43,9 @@
             "@putenv XDEBUG_MODE=coverage",
             "@php vendor\\bin\\phpunit --coverage-html tmp\\coverage"
         ],
+        "cs-check": "@php vendor/bin/php-cs-fixer check --diff",
+        "cs-fix": "@php vendor/bin/php-cs-fixer fix",
+        "prepare-hooks": "git config core.hooksPath .githooks",
         "post-create-project-cmd": [
             "@php windwalker pkg:install windwalker/unicorn lyrasoft/luna --tag routes --details 2",
             "Windwalker\\Core\\Composer\\StarterInstaller::rootInstall",
@@ -76,10 +79,7 @@
     "autoload-dev": {
         "psr-4": {
             "App\\Tests\\": "tests/"
-        },
-        "files": [
-            "tests/bootstrap.test.php"
-        ]
+        }
     },
     "config": {
         "platform": {
