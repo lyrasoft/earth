@@ -52,6 +52,10 @@
             "Lyrasoft\\Toolkit\\Installer\\EarthInstaller::install",
             "Lyrasoft\\Toolkit\\Installer\\EarthInstaller::npmrc"
         ],
+        "cs-check": "vendor/bin/php-cs-fixer check --diff",
+        "cs-fix": "vendor/bin/php-cs-fixer fix",
+        "prepare-hooks": "git config core.hooksPath .githooks",
+        "remove-hooks": "git config --local --unset core.hooksPath",
         "post-package-update": [
             "Windwalker\\Core\\Composer\\PackageUpgrader::upgrade"
         ],
