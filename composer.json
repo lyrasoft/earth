@@ -61,14 +61,11 @@
         ],
         "post-autoload-dump": [
             "@php windwalker pkg:postinstall || true",
-            "@php windwalker pkg:install lyrasoft/toolkit --tag ide -f --details 2 || true",
             "@php windwalker cache:clear renderer"
         ],
         "env": [
             "Windwalker\\Core\\Composer\\StarterInstaller::genEnv",
-            "Lyrasoft\\Toolkit\\Installer\\EarthInstaller::npmrc",
-            "@php windwalker pkg:install lyrasoft/toolkit --tag ide -f --details 2 || true",
-            "@php windwalker run prepare"
+            "Lyrasoft\\Toolkit\\Installer\\EarthInstaller::npmrc"
         ]
     },
     "autoload": {
