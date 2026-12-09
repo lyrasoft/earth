@@ -32,7 +32,7 @@ $user = $app->service(\Lyrasoft\Luna\User\UserService::class)->getUser();
 </script>
 
 @section('header')
-    <div class="navbar navbar-dark bg-dark navbar-expand-lg">
+    <div class="navbar navbar-dark bg-dark navbar-expand-lg lg:navbar-expand">
         <div class="container-fluid">
             <a class="navbar-brand" href="{{ $uri->path() }}">EARTH</a>
 
@@ -41,7 +41,7 @@ $user = $app->service(\Lyrasoft\Luna\User\UserService::class)->getUser();
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div id="top-navbar-content" class="collapse navbar-collapse">
-                <ul class="nav navbar-nav mr-auto">
+                <ul class="nav navbar-nav me-auto">
                     @section('nav')
                         @include('admin.global.layout.mainmenu')
                     @show

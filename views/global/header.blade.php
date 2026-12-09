@@ -28,7 +28,7 @@ $user = $app->service(UserService::class)->getUser();
 
 ?>
 <header>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <nav class="navbar navbar-expand-lg lg:navbar-expand navbar-dark bg-dark fixed-top" data-bs-theme="dark">
         <div class="container">
             <a class="navbar-brand" href="{{ $uri->path() }}">
                 <img src="{{ $asset->path('~/images/logo-h.svg') }}"
@@ -42,7 +42,7 @@ $user = $app->service(UserService::class)->getUser();
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 lg:mb-0">
                     <li class="nav-item">
                         <a class="nav-link active" aria-current="page" href="{{ $uri->path() }}">Home</a>
                     </li>
@@ -66,7 +66,7 @@ $user = $app->service(UserService::class)->getUser();
                     </li>
                 </ul>
 
-                <ul class="navbar-nav mb-2 mb-lg-0">
+                <ul class="navbar-nav mb-2 mb-lg-0 lg:mb-0">
                     <x-locale-dropdown class="nav-item" />
 
                     @if (!$user->isLogin())

@@ -36,11 +36,11 @@ $htmlFrame = $app->service(\Windwalker\Core\Html\HtmlFrame::class);
 
     {{-- Main Container --}}
     @section('container')
-    <div class="row gx-0 flex-lg-nowrap">
+    <div class="row gx-0 flex-lg-nowrap lg:flex-nowrap">
         {{-- Sidebar --}}
         @section('sidebar')
             @if (!$app->state('sidebar_hide'))
-                <div class="main-sidebar col-lg-2">
+                <div class="main-sidebar col-lg-2 lg:col-2">
                     @include('admin.global.layout.sidemenu')
                 </div>
             @endif
