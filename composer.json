@@ -37,11 +37,11 @@
     },
     "scripts": {
         "test": [
-            "@php vendor\\bin\\phpunit"
+            "@php vendor/bin/phpunit"
         ],
         "test:coverage": [
             "@putenv XDEBUG_MODE=coverage",
-            "@php vendor\\bin\\phpunit --coverage-html tmp\\coverage"
+            "@php vendor/bin/phpunit --coverage-html tmp/coverage"
         ],
         "cs-check": "@php vendor/bin/php-cs-fixer check --diff",
         "cs-fix": "@php vendor/bin/php-cs-fixer fix",
