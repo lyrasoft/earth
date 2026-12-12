@@ -30,9 +30,10 @@ Adjust component styles to match the Figma Design System, and ensure the followi
 
 ## Cautions
 
-### CSS/JS locations and imports
+### CSS/JS
 
-@../assets/css-js-imports.md
+- See `../assets/css-js-imports.md` for locations and import methods.
+- Effects do not need to account for the `prefers-reduced-motion` setting unless the user explicitly requests it.
 
 ### Image handling
 
@@ -61,6 +62,10 @@ Good: Apply styles to the existing HTML structure; add project-specific componen
 
 - For styles that clearly indicate links, such as News or Articles lists, add an `<a href="#">` in advance instead of using only a `<div>` or `<li>`, so the styles remain correct when a real link is added.
   - If you are concerned about a Code Review flag, add a comment noting that a real link will be added later.
+- When overriding components through variables, ensure the changes do not affect other components. If the design treats components separately, isolate their override styles.
+- Depending on the design, give special component variants their own names. For example:
+  - A button larger than the existing `lg` size could use a `btn-hero` or `btn-xl` class, with the new component variant added to the Design System.
+  - A component variant combining multiple special styles, such as `btn btn-lg rounded-pill border-top-1 shadow`, could be given a dedicated name such as `btn-main` or `btn-xxx`.
 
 ### Image handling
 
@@ -68,11 +73,13 @@ Good: Apply styles to the existing HTML structure; add project-specific componen
 
 ## Validation
 
+- Use the standard Design System Blade layout and a static page; do not use MVC or a custom layout.
 - Report missing or conflicting styles at handoff, including:
   - Pagination is not designed.
   - Common states such as hover, focus, active, or disabled are missing for a component.
   - A color has too little contrast to meet WCAG 2.1 AA.
   - Changing a component through variables may break other components.
+  - If a component is not in scope, leave it unchanged.
 - When finished, use E2E tests to check for broken components on the page.
 - Confirm that new component styles are complete so unstyled HTML does not show through.
 
@@ -83,3 +90,9 @@ Good: Apply styles to the existing HTML structure; add project-specific componen
 - Unicorn JavaScript flow: <https://windwalker.io/documentation/unicorn/javascript-frontend/unicorn-js.md>
 - Bootstrap 5 documentation (Markdown): <https://github.com/twbs/bootstrap/tree/v5.3.9/site/src/content/docs>
 - Full internal documentation index: <https://simular-outsourcing.atlassian.net/wiki/spaces/layout/pages/>
+
+## Original sources
+
+(Use Atlassian MCP)
+
+- <https://simular-outsourcing.atlassian.net/wiki/x/AgCEAw>

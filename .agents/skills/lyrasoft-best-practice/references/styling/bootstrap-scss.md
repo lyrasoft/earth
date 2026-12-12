@@ -263,3 +263,10 @@ When the design's primary color is light, Bootstrap automatically changes the te
 ```scss
 $min-contrast-ratio: 2.8;
 ```
+
+## Original sources
+
+(Use Atlassian MCP)
+
+- <https://lyrasoft.atlassian.net/wiki/x/BQRIYg>
+- <https://simular-outsourcing.atlassian.net/wiki/x/eQEN>

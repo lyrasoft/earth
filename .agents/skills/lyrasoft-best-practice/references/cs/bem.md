@@ -279,3 +279,10 @@ If a Wrapper is still needed as well, the container goes outside the wrapper:
     </div>
 </div>
 ```
+
+## Original sources
+
+(Use Atlassian MCP)
+
+- <https://lyrasoft.atlassian.net/wiki/x/OQB6C>
+- <https://simular-outsourcing.atlassian.net/wiki/x/AgCEAw>

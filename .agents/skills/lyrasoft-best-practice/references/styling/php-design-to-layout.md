@@ -57,11 +57,19 @@
 - Prefer wrapping the content in an `<article>` and use `<aside>` for metadata or related content to improve SEO and readability.
 - Add microdata / schema.org markup where appropriate.
 
+### Applicable to any page
+
+- For a static page, specify its location and name, for example `article/article-list`. If the name is unclear or cannot be determined from the design, ask the user to provide it.
+- Put files in the correct locations according to the documentation, and add menu links using the header menu or the specified menu registration structure.
+  - The top navigation menu is usually at `resources/menu/front/mainmenu.menu.php`.
+  - See the menu documentation: <https://windwalker.io/documentation/luna/systems/menu/static-menus.html#loading-from-files>
+
 ## Cautions
 
-### CSS/JS locations and imports
+### CSS/JS
 
-@../assets/css-js-imports.md
+- See `../assets/css-js-imports.md` for locations and import methods.
+- Effects do not need to account for the `prefers-reduced-motion` setting unless the user explicitly requests it.
 
 ### Image handling
 

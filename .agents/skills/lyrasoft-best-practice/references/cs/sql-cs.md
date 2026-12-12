@@ -102,3 +102,9 @@ $query->whereRaw('foo = %q', 'foo');
 // Bad
 $query->whereRaw('foo = "foo"'); // <-- This breaks in PostgreSQL or MSSQL
 ```
+
+## Original sources
+
+(Use Atlassian MCP)
+
+- <https://lyrasoft.atlassian.net/wiki/x/ToBTbg>

@@ -10,7 +10,7 @@ Review in this order:
 2. Security: input validation, authorization checks, SQL / XSS / injection risks, sensitive information exposure.
 3. Project conventions: patterns in `.github/instructions/` (PHP DDD structure, Nuxt structure, routes, DTOs, enums).
 4. Tests: new behavior has tests under `tests/`; existing tests still reflect behavior after the changes.
-5. Style: PHP follows PSR-12; frontend follows Airbnb ESLint.
+5. Style: PHP follows PER-CS; frontend follows Airbnb ESLint.
 
 ## PHP type reflection
 

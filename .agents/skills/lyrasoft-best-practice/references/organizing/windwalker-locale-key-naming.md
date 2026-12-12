@@ -132,3 +132,9 @@ Before extracting a noun, check the component and surrounding code:
 - **Title**: inspect the singular / plural form and context of the page, section, or API documentation being presented.
 
 Do not reuse a key just because the English text is the same; reuse it only when the **meaning and context** match. Follow any surrounding comments or explanatory text. For true plurals, use `choice()` (see [plural rules](https://windwalker.io/documentation/components/language/plurals.md) in the Windwalker Language documentation).
+
+## Original sources
+
+(Use Atlassian MCP)
+
+- <https://lyrasoft.atlassian.net/wiki/x/AQAEow>

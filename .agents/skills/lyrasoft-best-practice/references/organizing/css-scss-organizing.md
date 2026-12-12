@@ -75,15 +75,46 @@ Windwalker View generates body classes for each page. Use the page's body class 
 Example body classes for a frontend page: `stage-front module-front-article view-article-list layout-article-list h-no-transition env-env`.
 
 - See the View body class rules: <https://windwalker.io/documentation/framework/core-concepts/views/views.md#body-classes>
+- SCSS files are not automatically scoped to body classes; add the wrapper in each file yourself.
+  - MVC `assets/xxx.scss` files usually have an automatically generated `.view-xxx` wrapper.
 - Do not use a body class as a BEM block, or it cannot be reused across pages:
   - MVC views usually use a `.view-*` class as the wrapper.
-  - Static pages usually use `.view-page .layout-*` as the wrapper.
+  - Static pages, or initial layouts placed directly in a page, use `.view-page.layout-*` as the wrapper.
+
+```scss
+.view-home {
+  // Banner
+  .l-banner {
+    &--style1 {
+      background: $primary;
+    }
+
+    &__title {
+      // ...
+    }
+  }
+
+  // Sections
+  .l-section {
+    // Shared style
+    margin: 3rem 0;
+
+    &__title {
+      // ...
+    }
+  }
+
+  .l-section--features {
+    // Per-section style
+  }
+}
+```
 
 ```scss
 // Bad: the page class affects the whole page, and inner BEM elements cannot be reused across pages
 .view-article {
-  padding: 3rem;
-  &__header {}
+  padding: 3rem; // <-- Do not add styles to the top-level wrapper
+  &__header {} // <-- Do not treat the top-level wrapper as a BEM block
   &__title {}
 }
 
@@ -125,3 +156,9 @@ For example, `.btn.btn-article-cta` inherits the existing `.btn` styles, rather 
 ### Prefer extending Bootstrap utilities for global styles
 
 For example, use `.rounded-1|2|3|4|5` and `.shadow-lg|xl|xxl` instead of defining `.h-shadow-xxl` yourself, to avoid duplicate maintenance.
+
+## Original sources
+
+(Use Atlassian MCP)
+
+- <https://simular-outsourcing.atlassian.net/wiki/x/YQEN>

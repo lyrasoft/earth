@@ -63,3 +63,25 @@ curl_setopt($ch, CURLOPT_URL, $url);
 $http = new \Windwalker\Http\HttpClient();
 $res = $http->get($url);
 ```
+
+## Prefer object style for configuration parameters
+
+If a feature or package supports both array and object forms for options, prefer the object style:
+
+```php
+// Bad
+new HttpClient([
+    'headers' => [
+        'Accept' => 'application/json',
+    ],
+]);
+
+// Good
+new HttpClient(
+    new HttpClientOptions(
+        headers: [
+            'Accept' => 'application/json',
+        ],
+    )
+);
+```

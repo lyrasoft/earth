@@ -8,6 +8,7 @@
     - `/views/front/page/theme/` is protected and only accessible with `dev.php/` enabled; use it for initial layout files when the MVC has not yet been created.
   - Home has its own MVC from the start, so put its initial layout implementation directly in the MVC.
   - If the user requests an initial layout but the corresponding MVC already exists, ask where to place the files.
+  - During layout work, if you need to split a widget for inclusion, place it under `/views/widget/`. If it has many parameters, consider using an Edge Component (search the documentation).
 - CSS / SCSS files
   - Shared CSS / SCSS files, including component and layout styles, are under `/resources/assets/scss`.
   - MVC page CSS / SCSS files are under `/src/Module/{Stage}/{Subject}/assets/`.

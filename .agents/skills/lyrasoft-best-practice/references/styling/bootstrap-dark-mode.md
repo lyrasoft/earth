@@ -72,3 +72,9 @@ Reference: [Color background](https://getbootstrap.com/docs/5.3/helpers/color-ba
 ```
 
 Reference: [Colored links](https://getbootstrap.com/docs/5.3/helpers/colored-links/)
+
+## Original sources
+
+(Use Atlassian MCP)
+
+- <https://lyrasoft.atlassian.net/wiki/x/MgDSZw>

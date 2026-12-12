@@ -219,3 +219,9 @@ In a pure JS environment, use JSDoc to declare the type.
 /** @type {HTMLInputElement} */
 const el = document.querySelector('.foo');
 ```
+
+## Original sources
+
+(Use Atlassian MCP)
+
+- <https://lyrasoft.atlassian.net/wiki/x/K4BTbg>

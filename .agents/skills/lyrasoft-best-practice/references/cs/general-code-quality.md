@@ -2,7 +2,49 @@
 
 These baseline standards are language-agnostic. Apply them according to the language being reviewed. Unless a rule specifies a language, it applies to all languages.
 
-## Be explicit
+## Add comments for behaviors and code blocks
+
+Even if most of the code is not human-written, add comments where possible to clarify its intent and behavior. Prefer English.
+
+Comments may be used to:
+- Clearly separate large scopes; a long divider such as `------` may be used.
+- Describe the behavior and intent of individual small or medium-sized blocks.
+- Explain the reason for complex logic or regular expressions and the problem they solve.
+- Use a simple noun phrase to label a medium or large block.
+- Explain complex logic in detail, including its reason, purpose, and intent.
+
+Avoid:
+- Overly detailed, elementary-style comments.
+- Commenting every line.
+
+```scss
+// Features
+// ------------------------------
+.l-section--features {
+    // The background pattern
+    &::after {
+        background: url('...') repeat; // <-- the background image's purpose is unclear, so add a brief comment
+    }
+
+    header .title {} // <-- no need to comment on every element
+
+    // Feature Sliders <-- A small or medium-sized block may use a simple noun phrase as its label.
+    .c-feature-sliders {
+      &__title {}
+      &__previous {}
+      &__next {}
+      &__pagination {}
+    }
+}
+```
+
+```scss
+// This is the logo and navigation under the header section
+
+// This is 1 + 2 = 3
+
+// Add a background image here
+```
 
 ## Avoid compressing logic into a single line
 
@@ -54,7 +96,7 @@ if ($bar) {
 }
 ```
 
-## Avoid operations on unclear types
+## Avoid operations when types are unclear
 
 ```php
 // In PHP, use PHPDoc where appropriate

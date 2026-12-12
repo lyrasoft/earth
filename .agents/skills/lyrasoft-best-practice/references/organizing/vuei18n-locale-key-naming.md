@@ -235,3 +235,9 @@ Keep user menu navigation and actions in the existing `auth.user_menu.*` group.
 - `ui.nav.*`: sidebar navigation labels: `my_keywords`, `my_projects`, `billing`, `guide`, `create_project`
 - `ui.table.*`: table controls: `per_page`
 - `ui.settings.*`: language settings panel: `language_title`, `language_label`
+
+## Original sources
+
+(Use Atlassian MCP)
+
+- <https://lyrasoft.atlassian.net/wiki/x/AYAHow>

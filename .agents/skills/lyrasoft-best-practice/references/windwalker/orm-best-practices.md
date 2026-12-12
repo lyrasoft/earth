@@ -2,6 +2,29 @@
 
 ## Grouping and typing query results
 
+### Avoid passing plain arrays for full saves and updates
+
+Use an Entity object when creating or updating a complete record:
+
+```php
+// Bad
+$orm->createOne([
+    'title' => 'Foo',
+    'description' => 'Bar',
+    'state' => 1,
+]);
+
+// Good
+$item = new Foo();
+$item->title = 'Foo';
+$item->description = 'Bar';
+$item->state = 1;
+
+$orm->createOne($item);
+```
+
+Array arguments are still acceptable for partial-update methods such as `updateBatch()` and `updateBulk()`.
+
 ### Prefer automatic grouping
 
 Prefer using the ORM's `groupByJoins()` to group all joined columns into child objects.

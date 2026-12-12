@@ -893,3 +893,10 @@ Or start a new block instead.
     </header>
 </div>
 ```
+
+## Original sources
+
+(Use Atlassian MCP)
+
+- <https://lyrasoft.atlassian.net/wiki/x/EIAiZ>
+- <https://simular-outsourcing.atlassian.net/wiki/x/1oAO>
