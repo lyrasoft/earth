@@ -1,6 +1,12 @@
 name: Code Styles
 
-on: [ push, pull_request ]
+on:
+    push:
+        branches:
+            - staging
+            - master
+            - main
+    pull_request:
 
 jobs:
     php-cs-fixer:

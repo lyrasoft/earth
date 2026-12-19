@@ -1,6 +1,12 @@
 name: UnitTests
 
-on: [ push, pull_request ]
+on:
+    push:
+        branches:
+            - staging
+            - master
+            - main
+    pull_request:
 
 # Central config. Edit versions and DSNs here.
 env:
