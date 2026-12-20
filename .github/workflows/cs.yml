@@ -45,9 +45,9 @@ jobs:
                   restore-keys: ${{ runner.os }}-php-cs-fixer-
 
             - name: Detect coding standard violations
-              run: |
-                  if [ "$GITHUB_EVENT_NAME" = "pull_request" ]; then
-                    vendor/bin/php-cs-fixer check --format=checkstyle | cs2pr
-                  else
-                    composer cs-check
-                  fi
+              id: cs-check
+              run: composer cs-check
+
+            - name: Annotate coding standard violations
+              if: ${{ failure() && github.event_name == 'pull_request' && steps.cs-check.outcome == 'failure' }}
+              run: vendor/bin/php-cs-fixer check --format=checkstyle | cs2pr
