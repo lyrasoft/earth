@@ -86,7 +86,7 @@ return [
         AppType::CONSOLE->name => [],
         AppType::CLI_WEB->name => [],
         'all' => [
-            'inline' => ref('error.factories.handlers.inline'),
+            // 'inline' => ref('error.factories.handlers.inline'),
             'deprecation' => ref('error.factories.handlers.deprecation')
         ]
     ],
